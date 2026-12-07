@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#15130f">
+  <meta name="description" content="Discover the royal fragrance collection at RAZA PERFUMES. Premium attars crafted for your style.">
+  <title>RAZA PERFUMES | Your Style, Your Fragrance</title>
+  <link rel="icon" type="image/png" href="assets/raza-logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="storefront">
+    <div class="announcement">A TOUCH OF ROYALTY • DISCOVER YOUR SIGNATURE FRAGRANCE</div>
+
+    <header class="header">
+      <div class="wrap nav">
+        <a class="brand" href="#home">
+          <img id="logo" src="assets/raza-logo.png" alt="RAZA PERFUMES logo">
+          <span>
+            <strong>RAZA</strong>
+            <small>PERFUMES</small>
+          </span>
+        </a>
+
+        <nav class="links" id="navLinks" aria-label="Primary Navigation">
+          <a href="#home">HOME</a>
+          <a href="#shop">SHOP</a>
+          <a href="#about">OUR STORY</a>
+          <a href="#contact">CONTACT</a>
+          <a href="#admin" id="adminNavLink">ADMIN</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="iconbtn" id="openCartBtn" aria-label="Open shopping bag">
+            BAG <span class="cart-count" id="cartCount">0</span>
+          </button>
+          <button type="button" class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="wrap hero" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow">THE ART OF ARABIAN FRAGRANCE</div>
+          <h1>Wear the<br><em>royal</em> feeling.</h1>
+          <p>Discover a world of elegant aromas with RAZA PERFUMES. Thoughtfully presented attars for moments that deserve to be remembered.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#shop">EXPLORE COLLECTION &nbsp;→</a>
+            <a class="btn outline" href="#about">OUR STORY</a>
+          </div>
+        </div>
+        <div class="hero-visual" id="heroVisual">
+          <img src="assets/shanaya-attar.png" alt="Shanaya Attar by RAZA PERFUMES" id="heroImg">
+        </div>
+      </section>
+
+      <div class="trust wrap">
+        <div><b>ROYAL PRESENTATION</b>Premium look &amp; feel</div>
+        <div><b>MADE FOR EVERY MOMENT</b>Your signature scent</div>
+        <div><b>DELIVERY ACROSS INDIA</b>Order from anywhere</div>
+      </div>
+
+      <section class="section wrap" id="shop">
+        <div class="section-head">
+          <div class="eyebrow">DISCOVER YOUR FAVOURITE</div>
+          <h2>The Fragrance Collection</h2>
+          <p>Find the scent that feels like you.</p>
+        </div>
+        <div class="products" id="productGrid"></div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="wrap section about-grid">
+          <div class="about-art">
+            <img src="assets/raza-logo.png" alt="RAZA PERFUME — Attar Fragrances" class="about-crest">
+            <div class="about-tagline">A ROYAL FRAGRANCE JOURNEY</div>
+          </div>
+          <div>
+            <div class="eyebrow">MORE THAN A FRAGRANCE</div>
+            <h2>A signature that stays with you.</h2>
+            <p>At RAZA PERFUMES, we believe fragrance is a personal expression. Our collection is presented with a love for timeless elegance, thoughtful details and the rich inspiration of Arabian perfumery.</p>
+            <p>Find your favourite, make it yours, and let every moment leave a beautiful impression.</p>
+            <div class="features">
+              <div class="feature"><b>Elegant</b><span>Timeless presentation</span></div>
+              <div class="feature"><b>Personal</b><span>Made for your style</span></div>
+              <div class="feature"><b>Memorable</b><span>Fragrance moments</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <div class="wrap">
+          <div class="eyebrow">JOIN THE RAZA CIRCLE</div>
+          <h2>Stay close to the fragrance.</h2>
+          <p>Get updates on new arrivals and special offers.</p>
+          <form id="newsletterForm">
+            <input id="newsEmail" type="email" required placeholder="Your email address" aria-label="Email address">
+            <button type="submit" class="btn">SUBSCRIBE</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer wrap" id="contact">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="#home">
+            <span><strong>RAZA</strong><small>PERFUMES</small></span>
+          </a>
+          <p>Your style, your fragrance. Discover the royal experience with RAZA PERFUMES.</p>
+        </div>
+        <div>
+          <b>QUICK LINKS</b>
+          <ul>
+            <li><a href="#shop">Shop Collection</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#admin" id="footerAdminLink">Store Admin</a></li>
+          </ul>
+        </div>
+        <div>
+          <b>NEED HELP?</b>
+          <ul>
+            <li>Email: <a id="footerEmail" href="mailto:support@razaperfumes.com">support@razaperfumes.com</a></li>
+            <li>WhatsApp: <span id="footerWhatsapp">Configure in Admin</span></li>
+            <li>India-wide delivery</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <span>© <span id="year"></span> RAZA PERFUMES. All rights reserved.</span>
+        <span>YOUR STYLE, YOUR FRAGRANCE</span>
+      </div>
+    </footer>
+  </div>
+
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-box">
+      <button type="button" class="close" id="modalCloseBtn" aria-label="Close modal">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <section class="admin" id="adminPage" aria-label="Store Admin">
+    <div class="admin-top">
+      <div>
+        <div class="eyebrow">RAZA PERFUMES</div>
+        <h1 class="admin-title">Store Admin</h1>
+        <small class="muted-text">Manage your products and orders</small>
+      </div>
+      <div class="admin-top-actions">
+        <button type="button" class="btn outline" id="viewStoreBtn">VIEW STORE</button>
+        <button type="button" class="btn hidden" id="logoutAdminBtn">LOG OUT</button>
+      </div>
+    </div>
+
+    <div id="adminAuthGate" class="admin-panel auth-gate">
+      <div class="eyebrow">AUTHORISED ACCESS</div>
+      <h3>Admin Login</h3>
+      <div class="notice">Demo password: <b>raza123</b>. Replace client-side authentication with a secure backend before accepting live orders.</div>
+      <form id="adminLoginForm">
+        <div class="field">
+          <label for="adminPass">Password</label>
+          <input id="adminPass" type="password" required placeholder="Enter admin password">
+        </div>
+        <button type="submit" class="btn">LOGIN</button>
+      </form>
+    </div>
+
+    <div id="adminDashboard" class="hidden">
+      <div class="notice">Demo admin panel: this static version stores data in this browser only. Before taking real payments or customer orders, connect a secure backend, database, verified payment gateway and protected admin authentication.</div>
+
+      <div class="admin-grid">
+        <div class="stat"><small>Total products</small><strong id="statProducts">0</strong></div>
+        <div class="stat"><small>Total orders</small><strong id="statOrders">0</strong></div>
+        <div class="stat"><small>Pending orders</small><strong id="statPending">0</strong></div>
+        <div class="stat"><small>Order value</small><strong id="statRevenue">₹0</strong></div>
+      </div>
+
+      <div class="admin-panel">
+        <h3>Store Settings</h3>
+        <div class="field">
+          <label for="waNumber">WhatsApp number with country code (e.g. 919876543210)</label>
+          <input id="waNumber" placeholder="91XXXXXXXXXX">
+        </div>
+        <div class="field">
+          <label for="supportEmail">Support email</label>
+          <input id="supportEmail" type="email" placeholder="support@example.com">
+        </div>
+        <button type="button" class="btn" id="saveSettingsBtn">SAVE SETTINGS</button>
+      </div>
+
+      <div class="admin-panel" id="productFormPanel">
+        <h3>Add / Edit Product</h3>
+        <input type="hidden" id="editId">
+        <div class="form-row">
+          <div class="field">
+            <label for="pName">Product name</label>
+            <input id="pName" placeholder="e.g. Shanaya Attar">
+          </div>
+          <div class="field">
+            <label for="pTag">Collection badge</label>
+            <input id="pTag" placeholder="e.g. SIGNATURE or COLLECTION">
+          </div>
+        </div>
+        <div class="field">
+          <label for="pDesc">Description</label>
+          <textarea id="pDesc" rows="2" placeholder="Describe the fragrance"></textarea>
+        </div>
+        <div class="form-row three-col">
+          <div class="field">
+            <label for="pSize">Size</label>
+            <input id="pSize" placeholder="3ml">
+          </div>
+          <div class="field">
+            <label for="pPrice">Selling price (₹)</label>
+            <input id="pPrice" type="number" min="0" placeholder="199">
+          </div>
+          <div class="field">
+            <label for="pMrp">MRP (₹)</label>
+            <input id="pMrp" type="number" min="0" placeholder="249">
+          </div>
+        </div>
+        <div class="field">
+          <label for="pImage">Image URL (optional; local assets like assets/shanaya-attar.png can be used)</label>
+          <input id="pImage" placeholder="assets/shanaya-attar.png or https://...">
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn" id="saveProductBtn">SAVE PRODUCT</button>
+          <button type="button" class="btn outline" id="clearProductBtn">CLEAR</button>
+        </div>
+      </div>
+
+      <div class="admin-panel">
+        <h3>Products</h3>
+        <div id="adminProducts"></div>
+      </div>
+
+      <div class="admin-panel">
+        <h3>Customer Orders</h3>
+        <div id="adminOrders"></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toastRoot" class="toast-root" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
